@@ -1,0 +1,417 @@
+{
+  "about": "Provenance of every bundled photograph of pest-control-company-field-key: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/pest-control-company-field-key/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-28",
+  "originals": [
+    {
+      "master": "pexels-18504911.jpg",
+      "source": "pexels",
+      "pexelsId": 18504911,
+      "page": "https://www.pexels.com/photo/part-of-a-brick-house-overgrown-with-ivy-18504911/",
+      "photographer": "Sofía Marquet",
+      "photographerProfile": "https://www.pexels.com/@sofia-marquet-453708414/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/18504911/pexels-photo-18504911.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 2848,
+      "height": 4272,
+      "sha256": "174cb31c1b1f37236f77980c54be8c1e40f86eabfd5eeb140b516baae53de354",
+      "generated": false,
+      "uses": [
+        {
+          "id": "hero-house",
+          "crop": null,
+          "retouch": [],
+          "alt": "The upper storey of an old brick house against a blue sky: two tall chimneys, a white sash window and ivy climbing the wall."
+        }
+      ]
+    },
+    {
+      "master": "pexels-16891333.jpg",
+      "source": "pexels",
+      "pexelsId": 16891333,
+      "page": "https://www.pexels.com/photo/pigeons-sitting-on-a-roof-16891333/",
+      "photographer": "Selim Karadayı",
+      "photographerProfile": "https://www.pexels.com/@selimkrdy/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/16891333/pexels-photo-16891333.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4000,
+      "height": 6000,
+      "sha256": "c76a55d1abd20f6521c81d94c0fac796e762ea6e74bf4cdd9a2ed650a415e610",
+      "generated": false,
+      "uses": [
+        {
+          "id": "pigeons-roof",
+          "crop": {
+            "left": 873,
+            "top": 1800,
+            "width": 3127,
+            "height": 2347
+          },
+          "retouch": [],
+          "alt": "Dozens of pigeons resting in rows on a tiled roof beside a red brick chimney."
+        }
+      ]
+    },
+    {
+      "master": "pexels-11317178.jpg",
+      "source": "pexels",
+      "pexelsId": 11317178,
+      "page": "https://www.pexels.com/photo/pigeons-on-a-building-11317178/",
+      "photographer": "Ellie Burgin",
+      "photographerProfile": "https://www.pexels.com/@ellie-burgin-1661546/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/11317178/pexels-photo-11317178.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 3863,
+      "height": 3256,
+      "sha256": "ba6ad473e66815aa07b60062b9e854f9fad5e08cd0baa901673e6df7bbbfa9cd",
+      "generated": false,
+      "uses": [
+        {
+          "id": "pigeons-ledge",
+          "crop": null,
+          "retouch": [],
+          "alt": "Three pigeons sitting on a stone ledge in front of a red brick wall."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8090335.jpg",
+      "source": "pexels",
+      "pexelsId": 8090335,
+      "page": "https://www.pexels.com/photo/feathers-against-white-background-8090335/",
+      "photographer": "Ann Ostapenko",
+      "photographerProfile": "https://www.pexels.com/@ann-ostapenko-58133294/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8090335/pexels-photo-8090335.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4928,
+      "height": 3264,
+      "sha256": "5aa68fa7a8b125b820331586cbb1eda5909c4c312385b007aa0b849c2558348a",
+      "generated": false,
+      "uses": [
+        {
+          "id": "feathers",
+          "crop": null,
+          "retouch": [],
+          "alt": "Five small speckled brown feathers laid in a row on a white background."
+        }
+      ]
+    },
+    {
+      "master": "pexels-14710901.jpg",
+      "source": "pexels",
+      "pexelsId": 14710901,
+      "page": "https://www.pexels.com/photo/close-up-shot-of-a-common-wasp-on-white-background-14710901/",
+      "photographer": "Gio Modzmana",
+      "photographerProfile": "https://www.pexels.com/@gio-modzmana-388297992/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/14710901/pexels-photo-14710901.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4731,
+      "height": 3311,
+      "sha256": "e7a1fa969aad1d9031800fbb8342a144a2c094f1c77a3f630d206e76be3526a1",
+      "generated": false,
+      "uses": [
+        {
+          "id": "wasp",
+          "crop": null,
+          "retouch": [],
+          "alt": "A single common wasp, yellow and black, photographed close up on a white background."
+        }
+      ]
+    },
+    {
+      "master": "pexels-13016502.jpg",
+      "source": "pexels",
+      "pexelsId": 13016502,
+      "page": "https://www.pexels.com/photo/macro-of-bee-on-flower-13016502/",
+      "photographer": "Skyler Ewing",
+      "photographerProfile": "https://www.pexels.com/@skyler-ewing-266953/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/13016502/pexels-photo-13016502.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 3691,
+      "height": 2461,
+      "sha256": "bb006f5504433241945a708a97a83a7df2c039f8ba124ae99493ba4fb1357643",
+      "generated": false,
+      "uses": [
+        {
+          "id": "honeybee",
+          "crop": null,
+          "retouch": [],
+          "alt": "A honeybee gathering nectar on the orange centre of a coneflower."
+        }
+      ]
+    },
+    {
+      "master": "pexels-13153253.jpg",
+      "source": "pexels",
+      "pexelsId": 13153253,
+      "page": "https://www.pexels.com/photo/a-bee-on-lavender-flowers-13153253/",
+      "photographer": "Budget Bizar",
+      "photographerProfile": "https://www.pexels.com/@budget-bizar-92378004/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/13153253/pexels-photo-13153253.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "6a925f910dc025ddc09ae949302ae23d069f41ebc0d674e1f48b8624fcae19c2",
+      "generated": false,
+      "uses": [
+        {
+          "id": "bumblebee",
+          "crop": null,
+          "retouch": [],
+          "alt": "A bumblebee on a stem of purple lavender, with more lavender blurred behind it."
+        }
+      ]
+    },
+    {
+      "master": "pexels-18049871.jpg",
+      "source": "pexels",
+      "pexelsId": 18049871,
+      "page": "https://www.pexels.com/photo/close-up-of-a-mouse-18049871/",
+      "photographer": "Ralph",
+      "photographerProfile": "https://www.pexels.com/@ralph-407274/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/18049871/pexels-photo-18049871.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "1a3b54547cb1b252e5770574ebdd16a48bac96d2bf3fb65ca9e205813d0c7180",
+      "generated": false,
+      "uses": [
+        {
+          "id": "mouse",
+          "crop": null,
+          "retouch": [],
+          "alt": "A small brown wood mouse peering out from low green plants on the ground."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8020434.jpg",
+      "source": "pexels",
+      "pexelsId": 8020434,
+      "page": "https://www.pexels.com/photo/close-up-photo-of-an-ant-on-a-leaf-8020434/",
+      "photographer": "Egor Kamelev",
+      "photographerProfile": "https://www.pexels.com/@ekamelev/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8020434/pexels-photo-8020434.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4028,
+      "height": 2772,
+      "sha256": "aa14dddc35363f4c327174624cde37fcfcfcf915f4aa35fb65f00cc1ed615959",
+      "generated": false,
+      "uses": [
+        {
+          "id": "ant",
+          "crop": null,
+          "retouch": [],
+          "alt": "A single red and black ant walking along the edge of a green leaf."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5704187.jpg",
+      "source": "pexels",
+      "pexelsId": 5704187,
+      "page": "https://www.pexels.com/photo/stack-of-knitted-sweaters-on-white-surface-5704187/",
+      "photographer": "Anna Khomutova",
+      "photographerProfile": "https://www.pexels.com/@anna-khomutova-3562984/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5704187/pexels-photo-5704187.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 3840,
+      "height": 5760,
+      "sha256": "3bbb02fa2dee96acc183c472bc4751cde6cc8ef5bdaf85f7c17c0731abf03a78",
+      "generated": false,
+      "uses": [
+        {
+          "id": "knitwear",
+          "crop": {
+            "left": 0,
+            "top": 960,
+            "width": 3840,
+            "height": 3840
+          },
+          "retouch": [],
+          "alt": "Three folded cable-knit jumpers, cream, light brown and fawn, stacked on a white surface."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4177628.jpg",
+      "source": "pexels",
+      "pexelsId": 4177628,
+      "page": "https://www.pexels.com/photo/white-bed-linen-on-bed-4177628/",
+      "photographer": "Engin Akyurt",
+      "photographerProfile": "https://www.pexels.com/@enginakyurt/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4177628/pexels-photo-4177628.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 6048,
+      "height": 4032,
+      "sha256": "074a2c62ae9318d737927085a17895d748156b2600d5b19d369effdf0953c327",
+      "generated": false,
+      "uses": [
+        {
+          "id": "bed",
+          "crop": null,
+          "retouch": [],
+          "alt": "A neatly made bed with plain white sheets and two pillows, on an upholstered frame."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6375553.jpg",
+      "source": "pexels",
+      "pexelsId": 6375553,
+      "page": "https://www.pexels.com/photo/a-stainless-table-in-the-kitchen-6375553/",
+      "photographer": "Skylar Kang",
+      "photographerProfile": "https://www.pexels.com/@skylar-kang/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6375553/pexels-photo-6375553.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 2448,
+      "height": 3696,
+      "sha256": "06322b59aa70dc17deac48ae3c7b6439dcefb6a5e458c2926abc4d48176d7ead",
+      "generated": false,
+      "uses": [
+        {
+          "id": "kitchen",
+          "crop": {
+            "left": 140,
+            "top": 1380,
+            "width": 2010,
+            "height": 1508
+          },
+          "retouch": [
+            {
+              "left": 1560,
+              "top": 2300,
+              "width": 260,
+              "height": 260,
+              "blur": 12,
+              "why": "a printed brand label on a box under the counter"
+            }
+          ],
+          "alt": "The stainless steel cooking range of an empty commercial kitchen: pans on the hobs, white tiled walls and shelves of pots."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8146149.jpg",
+      "source": "pexels",
+      "pexelsId": 8146149,
+      "page": "https://www.pexels.com/photo/empty-kitchen-with-wooden-flooring-and-white-walls-8146149/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8146149/pexels-photo-8146149.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "5e58e917c3b94eaae597c44af66d9833381a05b45a5021d508b7e1a75e325f2d",
+      "generated": false,
+      "uses": [
+        {
+          "id": "empty-flat",
+          "crop": null,
+          "retouch": [],
+          "alt": "An empty, freshly decorated open-plan flat: dark wooden floor, white walls and cupboards, sunlight from a long window."
+        }
+      ]
+    },
+    {
+      "master": "pexels-30473221.jpg",
+      "source": "pexels",
+      "pexelsId": 30473221,
+      "page": "https://www.pexels.com/photo/sunlit-attic-window-with-wooden-interior-30473221/",
+      "photographer": "Kate Filatova",
+      "photographerProfile": "https://www.pexels.com/@kate-filatova-1861817299/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/30473221/pexels-photo-30473221.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 3213,
+      "height": 5712,
+      "sha256": "76513458b41dd1898f1e9e9ec3826136845e710aef5400d035c321f064c8156a",
+      "generated": false,
+      "uses": [
+        {
+          "id": "loft-window",
+          "crop": {
+            "left": 0,
+            "top": 0,
+            "width": 3213,
+            "height": 4284
+          },
+          "retouch": [
+            {
+              "left": 640,
+              "top": 3100,
+              "width": 320,
+              "height": 150,
+              "blur": 8,
+              "why": "a small maker’s label on the roof window’s handle"
+            }
+          ],
+          "alt": "Afternoon sun falling through a roof window onto the sloping walls of a loft room."
+        }
+      ]
+    },
+    {
+      "master": "pexels-35402056.jpg",
+      "source": "pexels",
+      "pexelsId": 35402056,
+      "page": "https://www.pexels.com/photo/victorian-terraced-houses-in-oxford-england-35402056/",
+      "photographer": "Peter Morch",
+      "photographerProfile": "https://www.pexels.com/@peter-morch-2157759396/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/35402056/pexels-photo-35402056.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 3222,
+      "height": 4296,
+      "sha256": "8629b85bfd56819d07847b8a36e02dede22672fbc527070cc4e4122c6ff7ccf3",
+      "generated": false,
+      "uses": [
+        {
+          "id": "terrace",
+          "crop": {
+            "left": 320,
+            "top": 0,
+            "width": 2902,
+            "height": 4296
+          },
+          "retouch": [],
+          "alt": "A long Victorian terrace of yellow brick houses with bay windows and iron railings, along a quiet pavement."
+        }
+      ]
+    },
+    {
+      "master": "pexels-31878049.jpg",
+      "source": "pexels",
+      "pexelsId": 31878049,
+      "page": "https://www.pexels.com/photo/brick-wall-with-single-window-and-drainpipe-31878049/",
+      "photographer": "Mohamad Salam",
+      "photographerProfile": "https://www.pexels.com/@mohamad-salam-1910975/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/31878049/pexels-photo-31878049.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 3421,
+      "height": 4276,
+      "sha256": "1e3ff65822f2881a116068e01b3703ef3fae1c588df9cb06760d8ceb6a8b1094",
+      "generated": false,
+      "uses": [
+        {
+          "id": "brick-window",
+          "crop": null,
+          "retouch": [],
+          "alt": "A weathered brick wall in low sunlight with one narrow white window and a black drainpipe."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "about": "The bundled photographs of this starter: real stock photographs from Pexels, under the Pexels licence (not MIT) — see PHOTOS.md. `master` names the original file, kept outside the repository (the collection's git-ignored masters/ folder); `crop` and `retouch` are in the original's pixels. scripts/process-photos.mjs turns each into public/photos/<id>-<width>.avif|webp and src/site/photos.generated.ts. Retouching is non-generative only: a light blur over a small brand mark or printed label.",
+  "photos": [
+    {
+      "id": "hero-house",
+      "master": "pexels-18504911.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 18504911,
+        "page": "https://www.pexels.com/photo/part-of-a-brick-house-overgrown-with-ivy-18504911/",
+        "photographer": "Sofía Marquet",
+        "profile": "https://www.pexels.com/@sofia-marquet-453708414/"
+      },
+      "widths": [
+        480,
+        720,
+        1080
+      ],
+      "alt": "The upper storey of an old brick house against a blue sky: two tall chimneys, a white sash window and ivy climbing the wall."
+    },
+    {
+      "id": "pigeons-roof",
+      "master": "pexels-16891333.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 16891333,
+        "page": "https://www.pexels.com/photo/pigeons-sitting-on-a-roof-16891333/",
+        "photographer": "Selim Karadayı",
+        "profile": "https://www.pexels.com/@selimkrdy/"
+      },
+      "crop": {
+        "left": 873,
+        "top": 1800,
+        "width": 3127,
+        "height": 2347
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "Dozens of pigeons resting in rows on a tiled roof beside a red brick chimney.",
+      "avifQuality": 40,
+      "webpQuality": 68
+    },
+    {
+      "id": "pigeons-ledge",
+      "master": "pexels-11317178.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 11317178,
+        "page": "https://www.pexels.com/photo/pigeons-on-a-building-11317178/",
+        "photographer": "Ellie Burgin",
+        "profile": "https://www.pexels.com/@ellie-burgin-1661546/"
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "Three pigeons sitting on a stone ledge in front of a red brick wall."
+    },
+    {
+      "id": "feathers",
+      "master": "pexels-8090335.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 8090335,
+        "page": "https://www.pexels.com/photo/feathers-against-white-background-8090335/",
+        "photographer": "Ann Ostapenko",
+        "profile": "https://www.pexels.com/@ann-ostapenko-58133294/"
+      },
+      "widths": [
+        360,
+        600,
+        900
+      ],
+      "alt": "Five small speckled brown feathers laid in a row on a white background."
+    },
+    {
+      "id": "wasp",
+      "master": "pexels-14710901.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 14710901,
+        "page": "https://www.pexels.com/photo/close-up-shot-of-a-common-wasp-on-white-background-14710901/",
+        "photographer": "Gio Modzmana",
+        "profile": "https://www.pexels.com/@gio-modzmana-388297992/"
+      },
+      "widths": [
+        360,
+        600,
+        900
+      ],
+      "alt": "A single common wasp, yellow and black, photographed close up on a white background."
+    },
+    {
+      "id": "honeybee",
+      "master": "pexels-13016502.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 13016502,
+        "page": "https://www.pexels.com/photo/macro-of-bee-on-flower-13016502/",
+        "photographer": "Skyler Ewing",
+        "profile": "https://www.pexels.com/@skyler-ewing-266953/"
+      },
+      "widths": [
+        360,
+        600,
+        900
+      ],
+      "alt": "A honeybee gathering nectar on the orange centre of a coneflower."
+    },
+    {
+      "id": "bumblebee",
+      "master": "pexels-13153253.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 13153253,
+        "page": "https://www.pexels.com/photo/a-bee-on-lavender-flowers-13153253/",
+        "photographer": "Budget Bizar",
+        "profile": "https://www.pexels.com/@budget-bizar-92378004/"
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "A bumblebee on a stem of purple lavender, with more lavender blurred behind it."
+    },
+    {
+      "id": "mouse",
+      "master": "pexels-18049871.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 18049871,
+        "page": "https://www.pexels.com/photo/close-up-of-a-mouse-18049871/",
+        "photographer": "Ralph",
+        "profile": "https://www.pexels.com/@ralph-407274/"
+      },
+      "widths": [
+        360,
+        600,
+        900
+      ],
+      "alt": "A small brown wood mouse peering out from low green plants on the ground."
+    },
+    {
+      "id": "ant",
+      "master": "pexels-8020434.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 8020434,
+        "page": "https://www.pexels.com/photo/close-up-photo-of-an-ant-on-a-leaf-8020434/",
+        "photographer": "Egor Kamelev",
+        "profile": "https://www.pexels.com/@ekamelev/"
+      },
+      "widths": [
+        360,
+        600,
+        900
+      ],
+      "alt": "A single red and black ant walking along the edge of a green leaf."
+    },
+    {
+      "id": "knitwear",
+      "master": "pexels-5704187.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 5704187,
+        "page": "https://www.pexels.com/photo/stack-of-knitted-sweaters-on-white-surface-5704187/",
+        "photographer": "Anna Khomutova",
+        "profile": "https://www.pexels.com/@anna-khomutova-3562984/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 960,
+        "width": 3840,
+        "height": 3840
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "Three folded cable-knit jumpers, cream, light brown and fawn, stacked on a white surface."
+    },
+    {
+      "id": "bed",
+      "master": "pexels-4177628.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 4177628,
+        "page": "https://www.pexels.com/photo/white-bed-linen-on-bed-4177628/",
+        "photographer": "Engin Akyurt",
+        "profile": "https://www.pexels.com/@enginakyurt/"
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "A neatly made bed with plain white sheets and two pillows, on an upholstered frame."
+    },
+    {
+      "id": "kitchen",
+      "master": "pexels-6375553.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 6375553,
+        "page": "https://www.pexels.com/photo/a-stainless-table-in-the-kitchen-6375553/",
+        "photographer": "Skylar Kang",
+        "profile": "https://www.pexels.com/@skylar-kang/"
+      },
+      "crop": {
+        "left": 140,
+        "top": 1380,
+        "width": 2010,
+        "height": 1508
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "The stainless steel cooking range of an empty commercial kitchen: pans on the hobs, white tiled walls and shelves of pots.",
+      "retouch": [
+        {
+          "left": 1560,
+          "top": 2300,
+          "width": 260,
+          "height": 260,
+          "blur": 12,
+          "why": "a printed brand label on a box under the counter"
+        }
+      ]
+    },
+    {
+      "id": "empty-flat",
+      "master": "pexels-8146149.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 8146149,
+        "page": "https://www.pexels.com/photo/empty-kitchen-with-wooden-flooring-and-white-walls-8146149/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "An empty, freshly decorated open-plan flat: dark wooden floor, white walls and cupboards, sunlight from a long window."
+    },
+    {
+      "id": "loft-window",
+      "master": "pexels-30473221.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 30473221,
+        "page": "https://www.pexels.com/photo/sunlit-attic-window-with-wooden-interior-30473221/",
+        "photographer": "Kate Filatova",
+        "profile": "https://www.pexels.com/@kate-filatova-1861817299/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 3213,
+        "height": 4284
+      },
+      "retouch": [
+        {
+          "left": 640,
+          "top": 3100,
+          "width": 320,
+          "height": 150,
+          "blur": 8,
+          "why": "a small maker’s label on the roof window’s handle"
+        }
+      ],
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "Afternoon sun falling through a roof window onto the sloping walls of a loft room."
+    },
+    {
+      "id": "terrace",
+      "master": "pexels-35402056.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 35402056,
+        "page": "https://www.pexels.com/photo/victorian-terraced-houses-in-oxford-england-35402056/",
+        "photographer": "Peter Morch",
+        "profile": "https://www.pexels.com/@peter-morch-2157759396/"
+      },
+      "crop": {
+        "left": 320,
+        "top": 0,
+        "width": 2902,
+        "height": 4296
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "A long Victorian terrace of yellow brick houses with bay windows and iron railings, along a quiet pavement.",
+      "avifQuality": 40,
+      "webpQuality": 68
+    },
+    {
+      "id": "brick-window",
+      "master": "pexels-31878049.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 31878049,
+        "page": "https://www.pexels.com/photo/brick-wall-with-single-window-and-drainpipe-31878049/",
+        "photographer": "Mohamad Salam",
+        "profile": "https://www.pexels.com/@mohamad-salam-1910975/"
+      },
+      "widths": [
+        480,
+        800,
+        1200
+      ],
+      "alt": "A weathered brick wall in low sunlight with one narrow white window and a black drainpipe.",
+      "avifQuality": 40,
+      "webpQuality": 68
+    }
+  ]
+}
